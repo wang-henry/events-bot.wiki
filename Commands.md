@@ -1,5 +1,5 @@
-List of all commands:
-* !add event <yyyy> <mm> <dd> <event name> (Add an event)
-* !remove event <yyyy> <mm> <dd> <index> (Remove an event)
-* !list events (Lists all events)
-* !help (Displays this message)
+List of all available commands:\
+```!events add <yyyy> <mm> <dd> <event name> (Add an event)```\
+```!events remove <yyyy> <mm> <dd> <index> (Remove an event)```\
+```!events list (Lists all events)```\
+```!help (Displays this message)```
