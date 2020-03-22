@@ -1,3 +1,9 @@
+## 2.1
+* Fixed bug where events could not be added due to dates not being a list
+* Fixed list duplicate display bug
+* Fixed removal bug
+* Added JSON dump in list if server does not have a file yet
+
 ## 2.0
 * Rewrote entire bot with discord.ext
 * Cleaned up code
