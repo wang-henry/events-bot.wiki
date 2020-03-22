@@ -4,4 +4,3 @@
 * Event Reminders
 * User Permissions
 * Repeated events, change to calendar
-* Migrate to python 3.7
